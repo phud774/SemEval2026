@@ -1,6 +1,6 @@
 # SemEval 2026 Task 10: PsyCoMark
 
-This repository contains a maintained implementation of the two systems described in [Dang et al., SemEval 2026](https://aclanthology.org/2026.semeval-1.111.pdf): sliding-window span extraction and emotion-aware conspiracy detection. The original notebooks, experiments, and generated data remain in `sub1/`, `sub2/`, `PreProcessingData/`, `PreProcessedData/`, and `model_version/`. The `semeval2026/` package is the supported entry point.
+This repository contains a maintained implementation of the two systems described in [Dang et al., SemEval 2026](https://aclanthology.org/2026.semeval-1.111.pdf): sliding-window span extraction and emotion-aware conspiracy detection. The `semeval2026/` package is the supported entry point. Legacy experiments and generated artifacts were removed from the current tree; tracked versions remain available in commit `2f241491ef76281d0965b7ff11cf5d89382f9b31`.
 
 ## Setup
 
@@ -52,7 +52,7 @@ python -m semeval2026 predict-detection --input artifacts/test_emotions.jsonl --
 python -m semeval2026 combine --spans artifacts/spans.jsonl --detection artifacts/detection.jsonl --output artifacts/submission.jsonl
 ```
 
-For augmentation, pass `--augmentation path/to/generated_with_emotions.jsonl` to `train-detection`. The legacy `PreProcessingData/groq/` scripts are historical experiments; generated examples are **optional**, and API credentials are not needed for this pipeline.
+For augmentation, pass `--augmentation path/to/generated_with_emotions.jsonl` to `train-detection`. Generated examples are **optional**, and API credentials are not needed for this pipeline. The archived generation scripts can be inspected with `git show 2f24149:PreProcessingData/groq/main.py`.
 
 ## Reproducibility notes
 

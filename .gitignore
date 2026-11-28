@@ -4,3 +4,13 @@ __pycache__/
 .venv/
 artifacts/
 *.egg-info/
+
+# Archived experiments and generated artifacts kept only in local workspaces.
+PreProcessedData/
+PreProcessingData/
+model_version/
+sub1/
+sub2/
+ensemble/
+testsub2/
+*.pt
